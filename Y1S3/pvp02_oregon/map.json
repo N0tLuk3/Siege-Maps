@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "key": "pvp02_oregon",
+  "version": "Y1S3",
+  "name": "Oregon",
+  "created": "2026-11-19 21:21",
+  "tex_max": 1024,
+  "objects": 18011,
+  "groups": 3729,
+  "meshes": 3697,
+  "materials": 588,
+  "textures": 1569,
+  "triangles": 1613996,
+  "spawn": [
+    -6.62,
+    -114.58186,
+    29.05128
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -81.64047,
+      -102.58186,
+      -3.0000002
+    ],
+    [
+      76.52142,
+      90.9335,
+      12.453776
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 188934,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 27992606,
+      "entries": 3697
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43978863,
+      "entries": 297
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43814325,
+      "entries": 250
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43249435,
+      "entries": 248
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43139823,
+      "entries": 195
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 42894606,
+      "entries": 134
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 42931096,
+      "entries": 143
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43914063,
+      "entries": 181
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43981749,
+      "entries": 92
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 8766171,
+      "entries": 29
+    }
+  ],
+  "total_bytes": 384851671
+}
