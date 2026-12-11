@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "key": "pvp14_favela",
+  "version": "Y2S1",
+  "name": "Favela",
+  "created": "2026-11-20 11:23",
+  "tex_max": 1024,
+  "objects": 27203,
+  "groups": 3682,
+  "meshes": 3584,
+  "materials": 505,
+  "textures": 1284,
+  "triangles": 2071755,
+  "spawn": [
+    102.09999,
+    -14.269129,
+    19.649195
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.7243521,
+      -2.2691286,
+      -6.864646
+    ],
+    [
+      159.2,
+      148.08633,
+      30.795906
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 251129,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 34821537,
+      "entries": 3584
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43915948,
+      "entries": 369
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43940645,
+      "entries": 339
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 17948597,
+      "entries": 576
+    }
+  ],
+  "total_bytes": 140877856
+}
