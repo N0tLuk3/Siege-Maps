@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "pvp08_bank",
+  "version": "Y1S0",
+  "name": "Bank",
+  "created": "2026-11-18 21:39",
+  "tex_max": 1024,
+  "objects": 43383,
+  "groups": 3803,
+  "meshes": 3760,
+  "materials": 613,
+  "textures": 1560,
+  "triangles": 2033582,
+  "spawn": [
+    -62.24392,
+    -49.00164,
+    18.750196
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -142.59903,
+      -37.00164,
+      -5.1075583
+    ],
+    [
+      2.709029,
+      64.1448,
+      10.643217
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 248406,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 31091533,
+      "entries": 3760
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43782847,
+      "entries": 309
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43673044,
+      "entries": 192
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43878574,
+      "entries": 191
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43574195,
+      "entries": 148
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43315229,
+      "entries": 159
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43953501,
+      "entries": 85
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43774644,
+      "entries": 238
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 35448297,
+      "entries": 238
+    }
+  ],
+  "total_bytes": 372740270
+}
