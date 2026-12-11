@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "key": "pvp05_plane",
+  "version": "Y1S1",
+  "name": "Presidential Plane",
+  "created": "2026-11-18 21:50",
+  "tex_max": 1024,
+  "objects": 14171,
+  "groups": 2084,
+  "meshes": 2062,
+  "materials": 394,
+  "textures": 951,
+  "triangles": 1965321,
+  "spawn": [
+    -1.0200671,
+    -81.14891,
+    24.790869
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -41.615902,
+      -69.14891,
+      -5.6282063
+    ],
+    [
+      275.088,
+      60.925495,
+      11.153573
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 116008,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 28993573,
+      "entries": 2062
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43459563,
+      "entries": 290
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43906975,
+      "entries": 223
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43704638,
+      "entries": 261
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 37967262,
+      "entries": 177
+    }
+  ],
+  "total_bytes": 198148019
+}
