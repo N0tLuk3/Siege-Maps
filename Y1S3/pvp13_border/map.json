@@ -1,0 +1,70 @@
+{
+  "format": 1,
+  "key": "pvp13_border",
+  "version": "Y1S3",
+  "name": "Border",
+  "created": "2026-11-19 21:27",
+  "tex_max": 1024,
+  "objects": 21515,
+  "groups": 3402,
+  "meshes": 3320,
+  "materials": 557,
+  "textures": 1383,
+  "triangles": 1862978,
+  "spawn": [
+    91.20021,
+    -146.9919,
+    24.586678
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -0.7223984,
+      -134.9919,
+      -3.2554848
+    ],
+    [
+      154.46613,
+      0.34103525,
+      14.383462
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 241094,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 29778818,
+      "entries": 3320
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43877959,
+      "entries": 270
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43136702,
+      "entries": 237
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43743739,
+      "entries": 196
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43975355,
+      "entries": 474
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 18151040,
+      "entries": 206
+    }
+  ],
+  "total_bytes": 222904707
+}
