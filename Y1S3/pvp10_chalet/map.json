@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "key": "pvp10_chalet",
+  "version": "Y1S3",
+  "name": "Chalet",
+  "created": "2026-11-19 21:26",
+  "tex_max": 1024,
+  "objects": 22360,
+  "groups": 3676,
+  "meshes": 3640,
+  "materials": 543,
+  "textures": 1363,
+  "triangles": 2416146,
+  "spawn": [
+    1.9229472,
+    -62.198677,
+    19.053349
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -69.89701,
+      -50.198677,
+      -4.941189
+    ],
+    [
+      54.842896,
+      53.195896,
+      9.036464
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 199857,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 40169592,
+      "entries": 3640
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43877757,
+      "entries": 282
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43467126,
+      "entries": 231
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 42919625,
+      "entries": 315
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43345201,
+      "entries": 202
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 41943378,
+      "entries": 160
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43545684,
+      "entries": 150
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 6493650,
+      "entries": 23
+    }
+  ],
+  "total_bytes": 305961870
+}

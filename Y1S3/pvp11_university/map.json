@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "key": "pvp11_university",
+  "version": "Y1S3",
+  "name": "Bartlett University",
+  "created": "2026-11-19 21:27",
+  "tex_max": 1024,
+  "objects": 32726,
+  "groups": 4131,
+  "meshes": 4084,
+  "materials": 527,
+  "textures": 1345,
+  "triangles": 2567057,
+  "spawn": [
+    2.3091102,
+    -69.114105,
+    28.451061
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -63.157837,
+      -57.1141,
+      -1.9743712
+    ],
+    [
+      55.660637,
+      64.05379,
+      8.536295
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 196479,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 38421200,
+      "entries": 4084
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43850418,
+      "entries": 353
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43150404,
+      "entries": 199
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43245295,
+      "entries": 169
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43725369,
+      "entries": 128
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43866581,
+      "entries": 209
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43130077,
+      "entries": 262
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 7620276,
+      "entries": 25
+    }
+  ],
+  "total_bytes": 307206099
+}
