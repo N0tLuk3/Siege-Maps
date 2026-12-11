@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "key": "pvp07_consulate",
+  "version": "Y1S2",
+  "name": "Consulate",
+  "created": "2026-11-18 22:09",
+  "tex_max": 1024,
+  "objects": 28156,
+  "groups": 4879,
+  "meshes": 4836,
+  "materials": 655,
+  "textures": 1687,
+  "triangles": 2322196,
+  "spawn": [
+    2.6447592,
+    -86.26992,
+    36.46386
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -76.615074,
+      -74.26992,
+      -0.90000004
+    ],
+    [
+      58.59228,
+      109.85385,
+      12.299999
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 212423,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 38973793,
+      "entries": 4836
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43832995,
+      "entries": 287
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 42249152,
+      "entries": 207
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43047958,
+      "entries": 159
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43671195,
+      "entries": 251
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43813674,
+      "entries": 204
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 42787668,
+      "entries": 187
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43331852,
+      "entries": 159
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43604071,
+      "entries": 229
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 1697675,
+      "entries": 4
+    }
+  ],
+  "total_bytes": 387222456
+}
