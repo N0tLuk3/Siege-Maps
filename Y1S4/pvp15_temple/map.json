@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "key": "pvp15_temple",
+  "version": "Y1S4",
+  "name": "Skyscraper",
+  "created": "2026-11-20 10:53",
+  "tex_max": 1024,
+  "objects": 23813,
+  "groups": 5165,
+  "meshes": 5044,
+  "materials": 522,
+  "textures": 1202,
+  "triangles": 2298199,
+  "spawn": [
+    72.913,
+    -83.65195,
+    20.448679
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -14.396223,
+      -71.65195,
+      -110.34554
+    ],
+    [
+      115.00003,
+      15.188506,
+      14.661117
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 222756,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 37874887,
+      "entries": 5044
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43999563,
+      "entries": 344
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43995850,
+      "entries": 542
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 6683830,
+      "entries": 316
+    }
+  ],
+  "total_bytes": 132776886
+}
