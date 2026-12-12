@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "pvp12_russiancafe",
+  "version": "Y2S3",
+  "name": "Kafe Dostoyevsky",
+  "created": "2026-11-20 12:21",
+  "tex_max": 1024,
+  "objects": 32486,
+  "groups": 4356,
+  "meshes": 4272,
+  "materials": 583,
+  "textures": 1505,
+  "triangles": 2082807,
+  "spawn": [
+    -7.8505845,
+    -83.25341,
+    30.62241
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -82.16924,
+      -71.25341,
+      -1.0000001
+    ],
+    [
+      55.484154,
+      41.200005,
+      17.599571
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 194670,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 33620903,
+      "entries": 4272
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43865434,
+      "entries": 324
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43665529,
+      "entries": 331
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43864661,
+      "entries": 178
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43740530,
+      "entries": 146
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43844815,
+      "entries": 184
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43978816,
+      "entries": 176
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43633949,
+      "entries": 92
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 34255442,
+      "entries": 74
+    }
+  ],
+  "total_bytes": 374664749
+}
