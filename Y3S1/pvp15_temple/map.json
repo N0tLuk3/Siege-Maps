@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "key": "pvp15_temple",
+  "version": "Y3S1",
+  "name": "Skyscraper",
+  "created": "2026-11-20 13:45",
+  "tex_max": 1024,
+  "objects": 24474,
+  "groups": 5498,
+  "meshes": 5150,
+  "materials": 533,
+  "textures": 1212,
+  "triangles": 2098742,
+  "spawn": [
+    72.5,
+    -67.90724,
+    15.15835
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -12.714935,
+      -55.90724,
+      -109.498856
+    ],
+    [
+      115.000015,
+      15.188506,
+      14.671381
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 226951,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 34439727,
+      "entries": 5150
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43755965,
+      "entries": 355
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43979540,
+      "entries": 186
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43944399,
+      "entries": 139
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43837348,
+      "entries": 127
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43697632,
+      "entries": 129
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43932094,
+      "entries": 158
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 24336900,
+      "entries": 118
+    }
+  ],
+  "total_bytes": 322150556
+}
