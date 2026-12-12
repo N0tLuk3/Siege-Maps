@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "pvp03_hereford_playgo",
+  "version": "Y2S3",
+  "name": "Hereford Base",
+  "created": "2026-11-20 12:14",
+  "tex_max": 1024,
+  "objects": 11557,
+  "groups": 2122,
+  "meshes": 2099,
+  "materials": 448,
+  "textures": 1160,
+  "triangles": 1480665,
+  "spawn": [
+    99.67332,
+    -14.2619,
+    41.311523
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.7001808,
+      -2.2619,
+      -3.9001815
+    ],
+    [
+      175.5,
+      184.82172,
+      11.799944
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 132116,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 22364382,
+      "entries": 2099
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43575276,
+      "entries": 250
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43642250,
+      "entries": 175
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43482869,
+      "entries": 267
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43803805,
+      "entries": 65
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43555960,
+      "entries": 108
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43705500,
+      "entries": 119
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43517417,
+      "entries": 128
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 17911629,
+      "entries": 48
+    }
+  ],
+  "total_bytes": 345691204
+}
