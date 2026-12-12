@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "fury_d03_junkyard",
+  "version": "Y3S1",
+  "name": "Outbreak: Junkyard (Event)",
+  "created": "2026-11-20 13:33",
+  "tex_max": 1024,
+  "objects": 48892,
+  "groups": 6798,
+  "meshes": 6143,
+  "materials": 750,
+  "textures": 1855,
+  "triangles": 3661875,
+  "spawn": [
+    -9.618354,
+    -92.10296,
+    29.948904
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -133.3753,
+      -80.10296,
+      -5.4
+    ],
+    [
+      129.9088,
+      95.3,
+      10.737563
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 462196,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 43999945,
+      "entries": 3030
+    },
+    {
+      "file": "geo_01.r6p",
+      "bytes": 23329260,
+      "entries": 3113
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43610202,
+      "entries": 326
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43476022,
+      "entries": 173
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43755169,
+      "entries": 132
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43890314,
+      "entries": 69
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43833925,
+      "entries": 107
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 42915297,
+      "entries": 76
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43510175,
+      "entries": 84
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43726109,
+      "entries": 110
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43995783,
+      "entries": 112
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43584888,
+      "entries": 151
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43546058,
+      "entries": 97
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43376367,
+      "entries": 158
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43878457,
+      "entries": 163
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 23334931,
+      "entries": 97
+    }
+  ],
+  "total_bytes": 658225098
+}

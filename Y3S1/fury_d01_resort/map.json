@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "fury_d01_resort",
+  "version": "Y3S1",
+  "name": "Outbreak: Resort (Event)",
+  "created": "2026-11-20 13:31",
+  "tex_max": 1024,
+  "objects": 51729,
+  "groups": 8683,
+  "meshes": 8101,
+  "materials": 866,
+  "textures": 2121,
+  "triangles": 3675329,
+  "spawn": [
+    1.4929664,
+    -12.025411,
+    55.939034
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -109.161674,
+      -0.025410611,
+      -3.9678013
+    ],
+    [
+      264.86057,
+      276.3756,
+      10.023012
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 472405,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 43999045,
+      "entries": 5235
+    },
+    {
+      "file": "geo_01.r6p",
+      "bytes": 23876146,
+      "entries": 2866
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43874479,
+      "entries": 333
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43826309,
+      "entries": 324
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 42810149,
+      "entries": 195
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 42959325,
+      "entries": 95
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43512781,
+      "entries": 91
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43054913,
+      "entries": 101
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43857365,
+      "entries": 86
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43402473,
+      "entries": 116
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43968215,
+      "entries": 140
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43984089,
+      "entries": 136
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43895632,
+      "entries": 138
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43924903,
+      "entries": 184
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43835274,
+      "entries": 166
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 4606575,
+      "entries": 16
+    }
+  ],
+  "total_bytes": 639860078
+}

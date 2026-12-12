@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "fury_d02_hospital",
+  "version": "Y3S1",
+  "name": "Outbreak: Hospital (Event)",
+  "created": "2026-11-20 13:32",
+  "tex_max": 1024,
+  "objects": 98470,
+  "groups": 8815,
+  "meshes": 8347,
+  "materials": 814,
+  "textures": 2030,
+  "triangles": 3437839,
+  "spawn": [
+    9.148127,
+    -124.842354,
+    61.00692
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -35.420593,
+      -112.842354,
+      0.0
+    ],
+    [
+      68.605,
+      143.71082,
+      25.669968
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 790511,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 43967371,
+      "entries": 6331
+    },
+    {
+      "file": "geo_01.r6p",
+      "bytes": 18925111,
+      "entries": 2016
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43878595,
+      "entries": 416
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43105574,
+      "entries": 288
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43905763,
+      "entries": 175
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43811492,
+      "entries": 102
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43924523,
+      "entries": 109
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 42979939,
+      "entries": 118
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43282555,
+      "entries": 151
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43930253,
+      "entries": 190
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43757621,
+      "entries": 172
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43364322,
+      "entries": 100
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43999527,
+      "entries": 180
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 9681723,
+      "entries": 29
+    }
+  ],
+  "total_bytes": 553304880
+}
