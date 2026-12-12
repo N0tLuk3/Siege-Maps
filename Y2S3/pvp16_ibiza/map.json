@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "key": "pvp16_ibiza",
+  "version": "Y2S3",
+  "name": "Coastline",
+  "created": "2026-11-20 12:24",
+  "tex_max": 1024,
+  "objects": 29469,
+  "groups": 4412,
+  "meshes": 4146,
+  "materials": 653,
+  "textures": 1632,
+  "triangles": 1610695,
+  "spawn": [
+    38.350006,
+    -15.682627,
+    21.371391
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -3.7000003,
+      -3.6826262,
+      -7.6424966
+    ],
+    [
+      163.75502,
+      105.15317,
+      11.3198805
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 252843,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 27132545,
+      "entries": 4146
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43687651,
+      "entries": 327
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43799096,
+      "entries": 320
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43997381,
+      "entries": 147
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43967429,
+      "entries": 134
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43151777,
+      "entries": 103
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43966678,
+      "entries": 120
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43890262,
+      "entries": 135
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 42873067,
+      "entries": 129
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43981100,
+      "entries": 138
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 36181874,
+      "entries": 79
+    }
+  ],
+  "total_bytes": 456881703
+}
