@@ -1,0 +1,95 @@
+{
+  "format": 1,
+  "key": "pvp17_themepark",
+  "version": "Y3S1",
+  "name": "Theme Park",
+  "created": "2026-11-20 13:47",
+  "tex_max": 1024,
+  "objects": 19970,
+  "groups": 4520,
+  "meshes": 4063,
+  "materials": 497,
+  "textures": 1245,
+  "triangles": 1628939,
+  "spawn": [
+    11.011,
+    -86.40977,
+    28.253914
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -47.167797,
+      -74.40977,
+      -0.38217103
+    ],
+    [
+      73.800514,
+      28.680706,
+      12.77027
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 255240,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 29217916,
+      "entries": 4063
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43745151,
+      "entries": 312
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43856562,
+      "entries": 156
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43985943,
+      "entries": 132
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43772825,
+      "entries": 82
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43342503,
+      "entries": 98
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43975380,
+      "entries": 79
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43991817,
+      "entries": 83
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43234562,
+      "entries": 96
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43736658,
+      "entries": 118
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 39889225,
+      "entries": 89
+    }
+  ],
+  "total_bytes": 463003782
+}
