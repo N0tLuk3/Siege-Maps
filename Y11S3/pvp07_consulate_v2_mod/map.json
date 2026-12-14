@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "pvp07_consulate_v2_mod",
+  "version": "Y11S3",
+  "name": "Consulate",
+  "created": "2026-11-27 16:39",
+  "tex_max": 1024,
+  "objects": 33025,
+  "groups": 6164,
+  "meshes": 5528,
+  "materials": 749,
+  "textures": 1910,
+  "triangles": 2047129,
+  "spawn": [
+    2.1053557,
+    -73.961395,
+    32.790886
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -74.472725,
+      -61.9614,
+      -0.90346706
+    ],
+    [
+      101.29964,
+      113.1346,
+      33.26627
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 301875,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 35757478,
+      "entries": 5528
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43602269,
+      "entries": 219
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43920076,
+      "entries": 197
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43967284,
+      "entries": 152
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43539543,
+      "entries": 172
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43320027,
+      "entries": 151
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43967387,
+      "entries": 136
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43107605,
+      "entries": 167
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43814481,
+      "entries": 130
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43999314,
+      "entries": 103
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43126511,
+      "entries": 118
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43626360,
+      "entries": 69
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43731803,
+      "entries": 88
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43676011,
+      "entries": 84
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 43521511,
+      "entries": 84
+    },
+    {
+      "file": "tex_14.r6p",
+      "bytes": 21592136,
+      "entries": 40
+    }
+  ],
+  "total_bytes": 668571671
+}
