@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "pvp01_house_v3_mod",
+  "version": "Y11S3",
+  "name": "House",
+  "created": "2026-11-26 16:06",
+  "tex_max": 1024,
+  "objects": 22102,
+  "groups": 7194,
+  "meshes": 6259,
+  "materials": 686,
+  "textures": 1860,
+  "triangles": 2087071,
+  "spawn": [
+    18.563929,
+    -51.643246,
+    21.312284
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -19.58378,
+      -39.643246,
+      -98.13242
+    ],
+    [
+      63.29999,
+      83.78418,
+      10.7012825
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 251808,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 37009392,
+      "entries": 6259
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43996158,
+      "entries": 218
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43816330,
+      "entries": 237
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43984786,
+      "entries": 165
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43911490,
+      "entries": 203
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43487547,
+      "entries": 136
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43431692,
+      "entries": 169
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43538047,
+      "entries": 144
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43896519,
+      "entries": 111
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43730466,
+      "entries": 116
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43987908,
+      "entries": 128
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43711279,
+      "entries": 91
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43898196,
+      "entries": 87
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 31648103,
+      "entries": 55
+    }
+  ],
+  "total_bytes": 594299721
+}
