@@ -1,0 +1,125 @@
+{
+  "format": 1,
+  "key": "pvp17_themepark_v2_mod",
+  "version": "Y11S3",
+  "name": "Theme Park",
+  "created": "2026-11-27 16:48",
+  "tex_max": 1024,
+  "objects": 19112,
+  "groups": 4272,
+  "meshes": 3833,
+  "materials": 623,
+  "textures": 1708,
+  "triangles": 1474497,
+  "spawn": [
+    8.400001,
+    -85.600006,
+    27.903175
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -46.326344,
+      -73.600006,
+      -0.55907655
+    ],
+    [
+      71.73993,
+      28.680706,
+      12.860238
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 263138,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 26365115,
+      "entries": 3833
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43850967,
+      "entries": 220
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43889777,
+      "entries": 175
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43930827,
+      "entries": 100
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 42416783,
+      "entries": 91
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43974201,
+      "entries": 103
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43909453,
+      "entries": 117
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43804269,
+      "entries": 106
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43773794,
+      "entries": 132
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43611219,
+      "entries": 115
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43957310,
+      "entries": 112
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43914141,
+      "entries": 80
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43502941,
+      "entries": 88
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43408059,
+      "entries": 88
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 43604454,
+      "entries": 57
+    },
+    {
+      "file": "tex_14.r6p",
+      "bytes": 43783516,
+      "entries": 76
+    },
+    {
+      "file": "tex_15.r6p",
+      "bytes": 24102225,
+      "entries": 48
+    }
+  ],
+  "total_bytes": 706062189
+}

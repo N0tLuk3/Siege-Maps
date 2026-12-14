@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "pvp19_tower",
+  "version": "Y11S3",
+  "name": "Tower",
+  "created": "2026-11-27 16:49",
+  "tex_max": 1024,
+  "objects": 33944,
+  "groups": 7309,
+  "meshes": 5801,
+  "materials": 560,
+  "textures": 1120,
+  "triangles": 2062416,
+  "spawn": [
+    0.0,
+    -42.287056,
+    13.600469
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -29.066227,
+      -30.287054,
+      -11.359999
+    ],
+    [
+      30.487556,
+      30.17081,
+      18.6094
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 319677,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 36466622,
+      "entries": 5801
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43966054,
+      "entries": 204
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43894967,
+      "entries": 142
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43342593,
+      "entries": 101
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43598982,
+      "entries": 149
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43942433,
+      "entries": 179
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43756377,
+      "entries": 186
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43737427,
+      "entries": 151
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 3725780,
+      "entries": 8
+    }
+  ],
+  "total_bytes": 346750912
+}
