@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "pvp04_clubhouse_mod",
+  "version": "Y11S3",
+  "name": "Clubhouse",
+  "created": "2026-11-26 16:08",
+  "tex_max": 1024,
+  "objects": 27239,
+  "groups": 4935,
+  "meshes": 4606,
+  "materials": 688,
+  "textures": 1670,
+  "triangles": 2072143,
+  "spawn": [
+    -67.0,
+    -14.4445,
+    34.03057
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -146.80313,
+      -2.4445002,
+      -4.4000072
+    ],
+    [
+      27.773874,
+      153.81302,
+      8.203022
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 279589,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 35052971,
+      "entries": 4606
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43948530,
+      "entries": 196
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43706726,
+      "entries": 253
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43979859,
+      "entries": 166
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43984877,
+      "entries": 203
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43563335,
+      "entries": 140
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43570477,
+      "entries": 135
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43823433,
+      "entries": 151
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43877381,
+      "entries": 91
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43198553,
+      "entries": 67
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43665948,
+      "entries": 80
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43992339,
+      "entries": 80
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43953727,
+      "entries": 80
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 8061412,
+      "entries": 28
+    }
+  ],
+  "total_bytes": 568659157
+}
