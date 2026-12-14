@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp14_favela_v2",
+  "version": "Y11S3",
+  "name": "Favela",
+  "created": "2026-11-27 16:46",
+  "tex_max": 1024,
+  "objects": 22487,
+  "groups": 7373,
+  "meshes": 4462,
+  "materials": 669,
+  "textures": 1787,
+  "triangles": 2034960,
+  "spawn": [
+    102.8,
+    -14.4445,
+    19.150576
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.6416183,
+      -2.4445002,
+      -6.600453
+    ],
+    [
+      156.18105,
+      130.37166,
+      24.15496
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 330050,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 35322517,
+      "entries": 4462
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43956355,
+      "entries": 259
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43819294,
+      "entries": 207
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43687682,
+      "entries": 147
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43854038,
+      "entries": 122
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43909042,
+      "entries": 76
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43022373,
+      "entries": 97
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43487506,
+      "entries": 152
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43648716,
+      "entries": 121
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43928761,
+      "entries": 110
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43629958,
+      "entries": 153
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43913668,
+      "entries": 149
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43977970,
+      "entries": 85
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43367863,
+      "entries": 76
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 17984497,
+      "entries": 33
+    }
+  ],
+  "total_bytes": 621840290
+}
