@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp13_border_v2_mod",
+  "version": "Y11S3",
+  "name": "Border",
+  "created": "2026-11-27 16:45",
+  "tex_max": 1024,
+  "objects": 21431,
+  "groups": 3696,
+  "meshes": 3521,
+  "materials": 638,
+  "textures": 1607,
+  "triangles": 1873726,
+  "spawn": [
+    90.9112,
+    -146.9919,
+    25.236927
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.1840979,
+      -134.9919,
+      -3.2554848
+    ],
+    [
+      154.72562,
+      1.6914489,
+      13.751473
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 260810,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 30713021,
+      "entries": 3521
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43209023,
+      "entries": 204
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43942261,
+      "entries": 196
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43868103,
+      "entries": 179
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43600428,
+      "entries": 163
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 42127796,
+      "entries": 116
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43919743,
+      "entries": 135
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43661761,
+      "entries": 136
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43493975,
+      "entries": 104
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43807314,
+      "entries": 68
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 42835685,
+      "entries": 61
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43252684,
+      "entries": 78
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43660123,
+      "entries": 67
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43999888,
+      "entries": 88
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 4670373,
+      "entries": 12
+    }
+  ],
+  "total_bytes": 601022988
+}
