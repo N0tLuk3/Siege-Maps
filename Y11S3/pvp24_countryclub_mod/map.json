@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp24_countryclub_mod",
+  "version": "Y11S3",
+  "name": "Emerald Plains",
+  "created": "2026-11-27 16:55",
+  "tex_max": 1024,
+  "objects": 25227,
+  "groups": 6852,
+  "meshes": 5389,
+  "materials": 636,
+  "textures": 1681,
+  "triangles": 1991616,
+  "spawn": [
+    2.1407814,
+    -149.02061,
+    53.582214
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -133.54294,
+      -137.02061,
+      -18.9
+    ],
+    [
+      141.74138,
+      102.5,
+      12.9
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 262279,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 35485659,
+      "entries": 5389
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43996814,
+      "entries": 233
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43747355,
+      "entries": 185
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43816797,
+      "entries": 170
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43065620,
+      "entries": 148
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43842826,
+      "entries": 164
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43946542,
+      "entries": 103
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43812970,
+      "entries": 126
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43205344,
+      "entries": 86
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43724612,
+      "entries": 76
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43894363,
+      "entries": 99
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43724999,
+      "entries": 83
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43997576,
+      "entries": 90
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43845655,
+      "entries": 104
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 4613574,
+      "entries": 14
+    }
+  ],
+  "total_bytes": 608982985
+}

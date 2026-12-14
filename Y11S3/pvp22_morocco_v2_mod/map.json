@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "pvp22_morocco_v2_mod",
+  "version": "Y11S3",
+  "name": "Fortress",
+  "created": "2026-11-27 16:53",
+  "tex_max": 1024,
+  "objects": 22266,
+  "groups": 6537,
+  "meshes": 5763,
+  "materials": 653,
+  "textures": 1759,
+  "triangles": 2167384,
+  "spawn": [
+    -67.4,
+    -14.715485,
+    36.25542
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -113.0101,
+      -2.7154841,
+      -54.034718
+    ],
+    [
+      4.2829437,
+      161.68723,
+      35.526443
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 294500,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 37658685,
+      "entries": 5763
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43706365,
+      "entries": 213
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43669720,
+      "entries": 190
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43645080,
+      "entries": 151
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43960127,
+      "entries": 124
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43603241,
+      "entries": 175
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43078478,
+      "entries": 102
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43963906,
+      "entries": 78
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43949508,
+      "entries": 104
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43791308,
+      "entries": 139
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 42693822,
+      "entries": 114
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43607931,
+      "entries": 90
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43833168,
+      "entries": 72
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 42853101,
+      "entries": 77
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 43625876,
+      "entries": 73
+    },
+    {
+      "file": "tex_14.r6p",
+      "bytes": 31254431,
+      "entries": 57
+    }
+  ],
+  "total_bytes": 679189247
+}
