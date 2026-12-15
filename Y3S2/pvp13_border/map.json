@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "key": "pvp13_border",
+  "version": "Y3S2",
+  "name": "Border",
+  "created": "2026-11-20 16:17",
+  "tex_max": 1024,
+  "objects": 22659,
+  "groups": 3614,
+  "meshes": 3526,
+  "materials": 574,
+  "textures": 1420,
+  "triangles": 1907661,
+  "spawn": [
+    91.1,
+    -146.9919,
+    24.68122
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.1840979,
+      -134.9919,
+      -3.2659457
+    ],
+    [
+      154.60326,
+      2.2785954,
+      13.900001
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 238905,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 30012198,
+      "entries": 3526
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43406851,
+      "entries": 269
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43700642,
+      "entries": 276
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43562959,
+      "entries": 130
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43786012,
+      "entries": 159
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43409644,
+      "entries": 91
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43871605,
+      "entries": 51
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43255037,
+      "entries": 78
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43725011,
+      "entries": 88
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43993448,
+      "entries": 76
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43998375,
+      "entries": 122
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 29129294,
+      "entries": 80
+    }
+  ],
+  "total_bytes": 496089981
+}
