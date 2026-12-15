@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "pvp28_stadiumbeta_v2_mod",
+  "version": "Y11S3",
+  "name": "Stadium Bravo",
+  "created": "2026-11-27 16:58",
+  "tex_max": 1024,
+  "objects": 10567,
+  "groups": 2737,
+  "meshes": 2518,
+  "materials": 390,
+  "textures": 920,
+  "triangles": 989992,
+  "spawn": [
+    37.86907,
+    -70.86888,
+    27.748531
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -37.750107,
+      -58.868877,
+      0.0
+    ],
+    [
+      196.21356,
+      56.92322,
+      88.41721
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 140121,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 16514822,
+      "entries": 2518
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43566753,
+      "entries": 186
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43517876,
+      "entries": 140
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43910395,
+      "entries": 136
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43264295,
+      "entries": 105
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43604068,
+      "entries": 98
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43694506,
+      "entries": 93
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43754474,
+      "entries": 85
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 42018273,
+      "entries": 77
+    }
+  ],
+  "total_bytes": 363985583
+}

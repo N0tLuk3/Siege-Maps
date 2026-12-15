@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "pvp26_viperstrike_mod",
+  "version": "Y11S3",
+  "name": "Viper Strike",
+  "created": "2026-11-27 16:57",
+  "tex_max": 1024,
+  "objects": 24853,
+  "groups": 4907,
+  "meshes": 4198,
+  "materials": 584,
+  "textures": 1478,
+  "triangles": 1917471,
+  "spawn": [
+    63.47808,
+    -78.3788,
+    31.47758
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -8.88616,
+      -66.3788,
+      0.0
+    ],
+    [
+      205.29962,
+      61.642117,
+      69.79715
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 327011,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 32829141,
+      "entries": 4198
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43576682,
+      "entries": 219
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43829677,
+      "entries": 164
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43995179,
+      "entries": 124
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43069287,
+      "entries": 116
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43559471,
+      "entries": 160
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43663144,
+      "entries": 139
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43803054,
+      "entries": 104
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43283587,
+      "entries": 113
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43183621,
+      "entries": 90
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43535827,
+      "entries": 86
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43852543,
+      "entries": 73
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43800833,
+      "entries": 83
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 2300301,
+      "entries": 7
+    }
+  ],
+  "total_bytes": 558609358
+}
