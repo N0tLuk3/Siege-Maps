@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "key": "pvp20_italy",
+  "version": "Y3S2",
+  "name": "Villa",
+  "created": "2026-11-20 16:21",
+  "tex_max": 1024,
+  "objects": 37143,
+  "groups": 7045,
+  "meshes": 6754,
+  "materials": 484,
+  "textures": 1178,
+  "triangles": 2132728,
+  "spawn": [
+    60.64965,
+    -388.4194,
+    27.016785
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -0.76858425,
+      -376.4194,
+      -13.472727
+    ],
+    [
+      122.930405,
+      1.6914489,
+      14.7775
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 260739,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 37677618,
+      "entries": 6754
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43715552,
+      "entries": 286
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43989775,
+      "entries": 160
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43414621,
+      "entries": 154
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43732435,
+      "entries": 247
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43479845,
+      "entries": 77
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43278770,
+      "entries": 96
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 38596889,
+      "entries": 158
+    }
+  ],
+  "total_bytes": 338146244
+}
