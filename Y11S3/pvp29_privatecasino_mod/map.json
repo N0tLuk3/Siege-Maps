@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "pvp29_privatecasino_mod",
+  "version": "Y11S3",
+  "name": "Private Casino",
+  "created": "2026-11-27 16:59",
+  "tex_max": 1024,
+  "objects": 21678,
+  "groups": 6222,
+  "meshes": 5435,
+  "materials": 735,
+  "textures": 1801,
+  "triangles": 1976677,
+  "spawn": [
+    -6.589375,
+    -56.200012,
+    23.470005
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -70.9908,
+      -44.200012,
+      0.0
+    ],
+    [
+      53.3,
+      24.1,
+      43.901554
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 239115,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 32687792,
+      "entries": 5435
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43911565,
+      "entries": 253
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43745843,
+      "entries": 199
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43838929,
+      "entries": 131
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 42830111,
+      "entries": 159
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43949912,
+      "entries": 156
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43570520,
+      "entries": 149
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43163331,
+      "entries": 76
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43698402,
+      "entries": 75
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43289809,
+      "entries": 96
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43023189,
+      "entries": 89
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 42793363,
+      "entries": 79
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43662049,
+      "entries": 74
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 42898256,
+      "entries": 98
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 43972936,
+      "entries": 110
+    },
+    {
+      "file": "tex_14.r6p",
+      "bytes": 13910184,
+      "entries": 57
+    }
+  ],
+  "total_bytes": 655185306
+}
