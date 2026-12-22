@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "pvp14_favela_v2_mod",
+  "version": "Y11S4",
+  "name": "Favela",
+  "created": "2026-12-22 20:57",
+  "tex_max": 1024,
+  "objects": 21260,
+  "groups": 7010,
+  "meshes": 4370,
+  "materials": 592,
+  "textures": 1617,
+  "triangles": 1998385,
+  "spawn": [
+    103.345085,
+    -14.715485,
+    19.35042
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.6416183,
+      -2.7154841,
+      -6.8599052
+    ],
+    [
+      157.79803,
+      141.5847,
+      25.948307
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 288925,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 34659788,
+      "entries": 4370
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43714156,
+      "entries": 251
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43903557,
+      "entries": 213
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43216317,
+      "entries": 122
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43764523,
+      "entries": 99
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43995230,
+      "entries": 132
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43756986,
+      "entries": 130
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43797775,
+      "entries": 134
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43605875,
+      "entries": 138
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 42665331,
+      "entries": 147
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43716198,
+      "entries": 81
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43372180,
+      "entries": 91
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43483101,
+      "entries": 76
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 2220031,
+      "entries": 3
+    }
+  ],
+  "total_bytes": 560159973
+}

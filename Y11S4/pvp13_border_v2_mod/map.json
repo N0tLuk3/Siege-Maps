@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp13_border_v2_mod",
+  "version": "Y11S4",
+  "name": "Border",
+  "created": "2026-12-22 20:57",
+  "tex_max": 1024,
+  "objects": 21390,
+  "groups": 3719,
+  "meshes": 3522,
+  "materials": 639,
+  "textures": 1618,
+  "triangles": 1867527,
+  "spawn": [
+    91.0,
+    -147.21864,
+    25.268538
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -1.1840979,
+      -135.21864,
+      -3.2568614
+    ],
+    [
+      154.72562,
+      2.2785954,
+      13.751475
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 261274,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 30645478,
+      "entries": 3522
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43597321,
+      "entries": 203
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43480797,
+      "entries": 210
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43753677,
+      "entries": 163
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43656145,
+      "entries": 165
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43799939,
+      "entries": 120
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43947030,
+      "entries": 150
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43865599,
+      "entries": 119
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43108588,
+      "entries": 100
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43462804,
+      "entries": 68
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43826407,
+      "entries": 62
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43453837,
+      "entries": 78
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43693692,
+      "entries": 68
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43242239,
+      "entries": 92
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 12812910,
+      "entries": 20
+    }
+  ],
+  "total_bytes": 610607737
+}
