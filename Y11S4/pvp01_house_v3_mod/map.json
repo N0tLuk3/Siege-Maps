@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp01_house_v3_mod",
+  "version": "Y11S4",
+  "name": "House",
+  "created": "2026-12-22 20:46",
+  "tex_max": 1024,
+  "objects": 22182,
+  "groups": 7173,
+  "meshes": 6240,
+  "materials": 685,
+  "textures": 1874,
+  "triangles": 2082866,
+  "spawn": [
+    18.522383,
+    -51.643246,
+    21.312284
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -19.58378,
+      -39.643246,
+      -98.13242
+    ],
+    [
+      63.29999,
+      83.78418,
+      10.702681
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 251573,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 36948805,
+      "entries": 6240
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43978512,
+      "entries": 222
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43898955,
+      "entries": 234
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43153612,
+      "entries": 164
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43517506,
+      "entries": 203
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43964081,
+      "entries": 130
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43399324,
+      "entries": 164
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43850571,
+      "entries": 144
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43248523,
+      "entries": 105
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43792523,
+      "entries": 117
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43726155,
+      "entries": 108
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43824128,
+      "entries": 111
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43745675,
+      "entries": 89
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43908037,
+      "entries": 78
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 3922505,
+      "entries": 5
+    }
+  ],
+  "total_bytes": 609130485
+}
