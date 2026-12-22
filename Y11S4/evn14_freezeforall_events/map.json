@@ -1,0 +1,80 @@
+{
+  "format": 1,
+  "key": "evn14_freezeforall_events",
+  "version": "Y11S4",
+  "name": "Freeze for All (Event)",
+  "created": "2026-12-22 21:19",
+  "tex_max": 1024,
+  "objects": 6463,
+  "groups": 1341,
+  "meshes": 1253,
+  "materials": 234,
+  "textures": 592,
+  "triangles": 684755,
+  "spawn": [
+    100.52772,
+    -12.000003,
+    42.474785
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      0.0,
+      -0.000002455116,
+      -2.9
+    ],
+    [
+      236.55888,
+      175.52254,
+      50.33851
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 118038,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 11910783,
+      "entries": 1253
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43684488,
+      "entries": 150
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43636405,
+      "entries": 95
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43261674,
+      "entries": 96
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43825011,
+      "entries": 70
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43707198,
+      "entries": 84
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43800563,
+      "entries": 95
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 1539958,
+      "entries": 2
+    }
+  ],
+  "total_bytes": 275484118
+}

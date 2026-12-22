@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "key": "onb02_tutorial_mod_playgo",
+  "version": "Y11S4",
+  "name": "Situations (Teil 2)",
+  "created": "2026-12-22 20:45",
+  "tex_max": 1024,
+  "objects": 4551,
+  "groups": 1305,
+  "meshes": 1241,
+  "materials": 351,
+  "textures": 875,
+  "triangles": 1031411,
+  "spawn": [
+    -79.4,
+    -315.11966,
+    87.80656
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -147.40001,
+      -303.11966,
+      -3.500001
+    ],
+    [
+      15.400001,
+      13.400001,
+      46.700024
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 79376,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 17845425,
+      "entries": 1241
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43836866,
+      "entries": 148
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43657382,
+      "entries": 123
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43917761,
+      "entries": 115
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43359972,
+      "entries": 119
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43880593,
+      "entries": 115
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43937018,
+      "entries": 72
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43180725,
+      "entries": 82
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43499261,
+      "entries": 84
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 10099350,
+      "entries": 17
+    }
+  ],
+  "total_bytes": 377293729
+}

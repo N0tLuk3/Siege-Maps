@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "key": "onb01_tutorial_mod_playgo",
+  "version": "Y11S4",
+  "name": "Situations (Teil 1)",
+  "created": "2026-12-22 20:45",
+  "tex_max": 1024,
+  "objects": 5585,
+  "groups": 1357,
+  "meshes": 1329,
+  "materials": 216,
+  "textures": 595,
+  "triangles": 502496,
+  "spawn": [
+    -98.3,
+    -27.400002,
+    16.09
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -136.3,
+      -15.400001,
+      -12.200001
+    ],
+    [
+      0.0000032186508,
+      64.5,
+      14.300001
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 76948,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 8479532,
+      "entries": 1329
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43989467,
+      "entries": 177
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43698732,
+      "entries": 124
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43987689,
+      "entries": 102
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43471031,
+      "entries": 86
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43557244,
+      "entries": 79
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 14826859,
+      "entries": 27
+    }
+  ],
+  "total_bytes": 242087502
+}

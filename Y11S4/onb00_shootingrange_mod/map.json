@@ -1,0 +1,75 @@
+{
+  "format": 1,
+  "key": "onb00_shootingrange_mod",
+  "version": "Y11S4",
+  "name": "Shooting Range",
+  "created": "2026-12-22 20:44",
+  "tex_max": 1024,
+  "objects": 2672,
+  "groups": 640,
+  "meshes": 623,
+  "materials": 253,
+  "textures": 633,
+  "triangles": 355851,
+  "spawn": [
+    42.6,
+    -60.00596,
+    23.764973
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -0.21889015,
+      -48.00596,
+      0.0
+    ],
+    [
+      78.913025,
+      103.43857,
+      55.6
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 48612,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 6301878,
+      "entries": 623
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43124621,
+      "entries": 175
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43919572,
+      "entries": 124
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43458888,
+      "entries": 119
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43907175,
+      "entries": 111
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43858697,
+      "entries": 87
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 11114769,
+      "entries": 17
+    }
+  ],
+  "total_bytes": 235734212
+}
