@@ -1,0 +1,85 @@
+{
+  "format": 1,
+  "key": "tdm01_mtown",
+  "version": "Y11S4",
+  "name": "M Town",
+  "created": "2026-12-22 21:14",
+  "tex_max": 1024,
+  "objects": 6445,
+  "groups": 1925,
+  "meshes": 1786,
+  "materials": 292,
+  "textures": 791,
+  "triangles": 664679,
+  "spawn": [
+    85.0003,
+    -12.000003,
+    27.880001
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -0.36779684,
+      -0.000002455116,
+      0.0
+    ],
+    [
+      146.94928,
+      107.94765,
+      41.93846
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 86656,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 11396372,
+      "entries": 1786
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43992618,
+      "entries": 162
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43871723,
+      "entries": 105
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43920873,
+      "entries": 123
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43941835,
+      "entries": 95
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43094320,
+      "entries": 83
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43964167,
+      "entries": 74
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43769787,
+      "entries": 78
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 39362739,
+      "entries": 71
+    }
+  ],
+  "total_bytes": 357401090
+}

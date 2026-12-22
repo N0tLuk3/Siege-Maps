@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "key": "pvp29_privatecasino_mod",
+  "version": "Y11S4",
+  "name": "Private Casino",
+  "created": "2026-12-22 21:13",
+  "tex_max": 1024,
+  "objects": 21988,
+  "groups": 6227,
+  "meshes": 5440,
+  "materials": 735,
+  "textures": 1803,
+  "triangles": 1977436,
+  "spawn": [
+    -6.6,
+    -56.200012,
+    23.470005
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -70.9908,
+      -44.200012,
+      0.0
+    ],
+    [
+      53.3,
+      24.1,
+      43.901554
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 239740,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 32699271,
+      "entries": 5440
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43911565,
+      "entries": 253
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43764813,
+      "entries": 204
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43312784,
+      "entries": 126
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43992447,
+      "entries": 165
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43081362,
+      "entries": 144
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43955120,
+      "entries": 152
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43359930,
+      "entries": 76
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43840171,
+      "entries": 75
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43839638,
+      "entries": 96
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43575462,
+      "entries": 91
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 42793363,
+      "entries": 79
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43662049,
+      "entries": 74
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 42898256,
+      "entries": 98
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 43972936,
+      "entries": 110
+    },
+    {
+      "file": "tex_14.r6p",
+      "bytes": 16130211,
+      "entries": 60
+    }
+  ],
+  "total_bytes": 659029118
+}
