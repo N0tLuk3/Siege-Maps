@@ -1,0 +1,115 @@
+{
+  "format": 1,
+  "key": "pvp24_countryclub_mod",
+  "version": "Y11S4",
+  "name": "Emerald Plains",
+  "created": "2026-12-22 21:06",
+  "tex_max": 1024,
+  "objects": 25253,
+  "groups": 6839,
+  "meshes": 5378,
+  "materials": 631,
+  "textures": 1681,
+  "triangles": 1991022,
+  "spawn": [
+    2.3631732,
+    -149.02061,
+    53.582214
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -133.54294,
+      -137.02061,
+      -18.9
+    ],
+    [
+      141.74138,
+      102.5,
+      12.9
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 262172,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 35473800,
+      "entries": 5378
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43940477,
+      "entries": 228
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43557972,
+      "entries": 185
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43997586,
+      "entries": 169
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43570163,
+      "entries": 143
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43835128,
+      "entries": 160
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43918691,
+      "entries": 103
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43828308,
+      "entries": 120
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43963261,
+      "entries": 94
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43509964,
+      "entries": 75
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43863041,
+      "entries": 95
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43926887,
+      "entries": 87
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43912711,
+      "entries": 90
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 43576046,
+      "entries": 104
+    },
+    {
+      "file": "tex_13.r6p",
+      "bytes": 12755389,
+      "entries": 28
+    }
+  ],
+  "total_bytes": 617891596
+}

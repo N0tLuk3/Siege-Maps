@@ -1,0 +1,110 @@
+{
+  "format": 1,
+  "key": "pvp23_australia_v2_mod",
+  "version": "Y11S4",
+  "name": "Outback",
+  "created": "2026-12-22 21:05",
+  "tex_max": 1024,
+  "objects": 19720,
+  "groups": 5890,
+  "meshes": 4729,
+  "materials": 644,
+  "textures": 1652,
+  "triangles": 1871557,
+  "spawn": [
+    51.346844,
+    -59.205997,
+    30.598917
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -15.372563,
+      -47.205997,
+      0.0
+    ],
+    [
+      95.092,
+      66.828354,
+      41.52461
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 257943,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 32931526,
+      "entries": 4729
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43969035,
+      "entries": 231
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43586644,
+      "entries": 165
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43884740,
+      "entries": 145
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43381230,
+      "entries": 109
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43330697,
+      "entries": 165
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43855022,
+      "entries": 176
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43075157,
+      "entries": 116
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43803255,
+      "entries": 104
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 42999374,
+      "entries": 109
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43751552,
+      "entries": 109
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 43330832,
+      "entries": 90
+    },
+    {
+      "file": "tex_11.r6p",
+      "bytes": 43989820,
+      "entries": 83
+    },
+    {
+      "file": "tex_12.r6p",
+      "bytes": 25942588,
+      "entries": 50
+    }
+  ],
+  "total_bytes": 582089415
+}
