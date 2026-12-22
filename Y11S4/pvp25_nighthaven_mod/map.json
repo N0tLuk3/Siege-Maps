@@ -1,0 +1,100 @@
+{
+  "format": 1,
+  "key": "pvp25_nighthaven_mod",
+  "version": "Y11S4",
+  "name": "Nighthaven Labs",
+  "created": "2026-12-22 21:07",
+  "tex_max": 1024,
+  "objects": 18802,
+  "groups": 4138,
+  "meshes": 3556,
+  "materials": 550,
+  "textures": 1388,
+  "triangles": 1446046,
+  "spawn": [
+    40.246418,
+    -64.74256,
+    26.039896
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -8.026842,
+      -52.74256,
+      0.0
+    ],
+    [
+      119.598236,
+      139.41016,
+      42.58645
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 236004,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 24749821,
+      "entries": 3556
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43800434,
+      "entries": 243
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43970217,
+      "entries": 160
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43931771,
+      "entries": 130
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43696467,
+      "entries": 157
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43704804,
+      "entries": 116
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43247668,
+      "entries": 93
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43817861,
+      "entries": 99
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 42991286,
+      "entries": 113
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 43545271,
+      "entries": 81
+    },
+    {
+      "file": "tex_09.r6p",
+      "bytes": 43905058,
+      "entries": 83
+    },
+    {
+      "file": "tex_10.r6p",
+      "bytes": 39126888,
+      "entries": 113
+    }
+  ],
+  "total_bytes": 500723550
+}

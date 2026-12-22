@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "key": "pvp27_stadiumalpha_v2_mod",
+  "version": "Y11S4",
+  "name": "Stadium Alpha",
+  "created": "2026-12-22 21:09",
+  "tex_max": 1024,
+  "objects": 9122,
+  "groups": 2730,
+  "meshes": 2468,
+  "materials": 399,
+  "textures": 976,
+  "triangles": 1025359,
+  "spawn": [
+    41.49738,
+    -71.8811,
+    27.05252
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -34.564533,
+      -59.881107,
+      0.0
+    ],
+    [
+      185.0,
+      55.42316,
+      88.10962
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 133600,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 16807275,
+      "entries": 2468
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43814892,
+      "entries": 177
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43653869,
+      "entries": 148
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43973585,
+      "entries": 118
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43331895,
+      "entries": 156
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43807555,
+      "entries": 79
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43418455,
+      "entries": 113
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43818560,
+      "entries": 76
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43219818,
+      "entries": 86
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 15733374,
+      "entries": 23
+    }
+  ],
+  "total_bytes": 381712878
+}
