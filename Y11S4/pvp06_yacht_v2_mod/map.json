@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "key": "pvp06_yacht_v2_mod",
+  "version": "Y11S4",
+  "name": "Yacht",
+  "created": "2026-12-22 20:49",
+  "tex_max": 1024,
+  "objects": 23314,
+  "groups": 4782,
+  "meshes": 4680,
+  "materials": 574,
+  "textures": 1440,
+  "triangles": 2199852,
+  "spawn": [
+    17.504507,
+    -12.033449,
+    47.700665
+  ],
+  "spawn_yaw": 1.5707964,
+  "bounds": [
+    [
+      -14.680386,
+      -0.03344942,
+      -0.0010371809
+    ],
+    [
+      52.214294,
+      170.17285,
+      17.306845
+    ]
+  ],
+  "parts": [
+    {
+      "file": "scene_00.r6p",
+      "bytes": 228403,
+      "entries": 2
+    },
+    {
+      "file": "geo_00.r6p",
+      "bytes": 34510155,
+      "entries": 4680
+    },
+    {
+      "file": "tex_00.r6p",
+      "bytes": 43979823,
+      "entries": 232
+    },
+    {
+      "file": "tex_01.r6p",
+      "bytes": 43910531,
+      "entries": 231
+    },
+    {
+      "file": "tex_02.r6p",
+      "bytes": 43999985,
+      "entries": 181
+    },
+    {
+      "file": "tex_03.r6p",
+      "bytes": 43450025,
+      "entries": 158
+    },
+    {
+      "file": "tex_04.r6p",
+      "bytes": 43687973,
+      "entries": 115
+    },
+    {
+      "file": "tex_05.r6p",
+      "bytes": 43889245,
+      "entries": 170
+    },
+    {
+      "file": "tex_06.r6p",
+      "bytes": 43865576,
+      "entries": 155
+    },
+    {
+      "file": "tex_07.r6p",
+      "bytes": 43952502,
+      "entries": 136
+    },
+    {
+      "file": "tex_08.r6p",
+      "bytes": 17909467,
+      "entries": 62
+    }
+  ],
+  "total_bytes": 403383685
+}
